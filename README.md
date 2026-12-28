@@ -6,7 +6,7 @@
 
 <h3 align="left">About Me</h3>
 <p align="left">
-I’m a Master’s degree graduate in Information Technology focusing on Data Engineering, Machine Learning, and AI systems. I enjoy building end-to-end data pipelines, working with multimodal and predictive models, and experimenting with practical software solutions. I’m always looking to learn new tools, solve real-world problems, and turn ideas into working projects.
+I’m a Master’s degree graduate in Information Technology focusing on Data Analysis, Data Engineering, Machine Learning, and AI systems. I enjoy building end-to-end data pipelines, working with multimodal and predictive models, and experimenting with practical software solutions. I’m always looking to learn new tools, solve real-world problems, and turn ideas into working projects.
 </p>
 <h3 align="left">Connect with me:</h3>
 <p align="left">
