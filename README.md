@@ -4,16 +4,10 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=nurul111&label=Profile%20views&color=0e75b6&style=flat" alt="nurul111" /> </p>
 
-<p align="left"> <a href="https://twitter.com/nurulaminfahad" target="blank"><img src="https://img.shields.io/twitter/follow/nurulaminfahad?logo=twitter&style=for-the-badge" alt="nurulaminfahad" /></a> </p>
-
-- 🔭 I’m have pursued a **master’s degree in computer engineering** at **Åbo Akademi in Vaasa,Finland**
-
-- 🌱 I’m learning **Data Science, AI, ML, Data analysis, Data Engineering**
-
-- 💬 Ask me about **Python**
-
-- 📫 How to reach me **nurulamincsec@gmail.com**
-
+<h3 align="left">About Me</h3>
+<p align="left">
+I’m a Master’s degree graduate in Information Technology focusing on Data Engineering, Machine Learning, and AI systems. I enjoy building end-to-end data pipelines, working with multimodal and predictive models, and experimenting with practical software solutions. I’m always looking to learn new tools, solve real-world problems, and turn ideas into working projects.
+</p>
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://twitter.com/nurulaminfahad" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="nurulaminfahad" height="30" width="40" /></a>
